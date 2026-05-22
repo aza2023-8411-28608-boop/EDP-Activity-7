@@ -1,7 +1,7 @@
 -- ---------------------------------------------------------
 -- RETRO RECORD STORE DATABASE (COMPLETE WITH USER SYSTEM)
 -- ---------------------------------------------------------
-
+-- UPDATE COMMENT FOR ACTIVITY 7
 CREATE DATABASE IF NOT EXISTS RetroRecordStore;
 USE RetroRecordStore;
 
